@@ -1,0 +1,6 @@
+.openclaw/
+*.key
+*.pem
+.env
+node_modules/
+*.log
